@@ -7,11 +7,13 @@ import { defineConfig } from 'vite';
 export default defineConfig({
     plugins: [
         laravel({
-            input: ['resources/js/app.ts'],
+            input: ['resources/js/app.ts','resources/js/widgets.ts',],
             ssr: 'resources/js/ssr.ts',
             refresh: true,
         }),
-        tailwindcss(),
+        tailwindcss({
+            config: './tailwind.config.js' // Explicitly point to config
+        }),
         wayfinder({
             formVariants: true,
         }),

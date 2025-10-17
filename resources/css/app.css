@@ -1,5 +1,61 @@
 @import 'tailwindcss';
 
+@theme {
+    /* Custom Color Palette */
+
+    /* Gold Colors */
+    --color-gold-50: #fdfaf5;
+    --color-gold-100: #fbf4ea;
+    --color-gold-200: #f5e6cc;
+    --color-gold-300: #eed3a9;
+    --color-gold-400: #dfb882;
+    --color-gold-500: #d09d65; /* Your main gold color */
+    --color-gold-600: #b8854d;
+    --color-gold-700: #96683b;
+    --color-gold-800: #7a5330;
+    --color-gold-900: #64442a;
+    --color-gold-950: #352215;
+
+    /* Complementary Neutrals: Stone */
+    --color-stone-50: #fafaf9;
+    --color-stone-100: #f5f5f4;
+    --color-stone-200: #e7e5e4;
+    --color-stone-300: #d6d3d1;
+    --color-stone-400: #a8a29e;
+    --color-stone-500: #78716c;
+    --color-stone-600: #57534e;
+    --color-stone-700: #44403c;
+    --color-800: #292524;
+    --color-stone-900: #1c1917;
+    --color-stone-950: #0c0a09;
+
+    /* Warm Accents: Bronze */
+    --color-bronze-50: #fdf8f3;
+    --color-bronze-100: #f7ede4;
+    --color-bronze-200: #eed6c4;
+    --color-bronze-300: #e2b895;
+    --color-bronze-400: #d39666;
+    --color-bronze-500: #c17a45;
+    --color-bronze-600: #a36238;
+    --color-bronze-700: #834c30;
+    --color-bronze-800: #6b3e29;
+    --color-bronze-900: #583425;
+    --color-bronze-950: #301a12;
+
+    /* Cool Accents: Slate */
+    --color-slate-50: #f8fafc;
+    --color-slate-100: #f1f5f9;
+    --color-slate-200: #e2e8f0;
+    --color-slate-300: #cbd5e1;
+    --color-slate-400: #94a3b8;
+    --color-slate-500: #64748b;
+    --color-slate-600: #475569;
+    --color-slate-700: #334155;
+    --color-slate-800: #1e293b;
+    --color-slate-900: #0f172a;
+    --color-slate-950: #020617;
+}
+
 @import 'tw-animate-css';
 
 @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
@@ -8,10 +64,7 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
-    --font-sans:
-        Instrument Sans, ui-sans-serif, system-ui, sans-serif,
-        'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
-        'Noto Color Emoji';
+    --font-sans: 'Space Grotesk', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
 
     --radius-lg: var(--radius);
     --radius-md: calc(var(--radius) - 2px);
